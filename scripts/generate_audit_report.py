@@ -3,8 +3,10 @@ from pathlib import Path
 import argparse
 import json
 
-from audit_repository import inspect_repository
-from inspect_experiment_evidence import inspect_experiment_evidence
+from scripts.audit_repository import inspect_repository
+from scripts.inspect_experiment_evidence import (
+    inspect_experiment_evidence,
+)
 
 
 def generate_report(repository: Path) -> dict:
